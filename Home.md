@@ -1,40 +1,69 @@
-Welcome to the plugin.core wiki!
 Plugin.core是一个提供组件定义，组件代理，调用拦截，全局环境等功能组件，可以用于管理项目中服务和实现的依赖关系，采用灵活的hoconf配置，灵活的架构
 
-## 开始使用
+## 基于Hoconf配置
+* 拥有json的语法，但比json更宽松，更适合做配置语言
+```java
+#组件列表
+plugins:[
+		com.YaNan.frame.plugin.builder.resolver.DateParameterResolver,#日期解析
+		{
+			class:com.test.SimpleRegister,
+			id:test1,
+			init:init2
+			field.name:test1 from plug
+			field.date.date:"2020-07-17 09:51:35"
+		}
+```
+## 注解开发
+* 快速开发，不长改变的配置，使用注解更方便
+```java
+	package com.test;
 
-* [1.0 安装](https://github.com/tja414312570/plugin.core/wiki/install)
-* [2.0 HelloWorld](https://github.com/tja414312570/plugin.core/wiki/helloworld)
+	import java.util.Date;
+	import java.util.List;
 
-## API
-# [注解定义](https://github.com/tja414312570/plugin.core/wiki/annotation)
-* [@Register](https://github.com/tja414312570/plugin.core/wiki/)
-* [@Service](https://github.com/tja414312570/plugin.core/wiki/)
-* [@Support](https://github.com/tja414312570/plugin.core/wiki/)
-* [@AfterInstantiation](https://github.com/tja414312570/plugin.core/wiki/)
-* [@Variable](https://github.com/tja414312570/plugin.core/wiki/)
-* [其它注解](https://github.com/tja414312570/plugin.core/wiki/)
-# [配置文件定义](https://github.com/tja414312570/plugin.core/wiki/)
-* [plugins](https://github.com/tja414312570/plugin.core/wiki/)
-* [class](https://github.com/tja414312570/plugin.core/wiki/)
-* [id](https://github.com/tja414312570/plugin.core/wiki/)
-* [args](https://github.com/tja414312570/plugin.core/wiki/)
-* [method](https://github.com/tja414312570/plugin.core/wiki/)
-* [attr](https://github.com/tja414312570/plugin.core/wiki/)
-* [init](https://github.com/tja414312570/plugin.core/wiki/)
-* [field](https://github.com/tja414312570/plugin.core/wiki/)
-* [attribute](https://github.com/tja414312570/plugin.core/wiki/)
-* [signlton](https://github.com/tja414312570/plugin.core/wiki/)
-* [priority](https://github.com/tja414312570/plugin.core/wiki/)
-* [model](https://github.com/tja414312570/plugin.core/wiki/)
-* [service](https://github.com/tja414312570/plugin.core/wiki/)
-* [ref](https://github.com/tja414312570/plugin.core/wiki/)
-# [拦截器](https://github.com/tja414312570/plugin.core/wiki/)
-* [属性准备 FieldHandler](https://github.com/tja414312570/plugin.core/wiki/)
-* [实例拦截 InstanceHandler](https://github.com/tja414312570/plugin.core/wiki/)
-* [调用拦截 InvokeHandler](https://github.com/tja414312570/plugin.core/wiki/)
-# [参数解析](https://github.com/tja414312570/plugin.core/wiki/)
-# [事件管理](https://github.com/tja414312570/plugin.core/wiki/)
-* [事件注册](https://github.com/tja414312570/plugin.core/wiki/)
-* [事件分发](https://github.com/tja414312570/plugin.core/wiki/)
-* [事件移除](https://github.com/tja414312570/plugin.core/wiki/)
+	import com.yanan.frame.plugin.annotations.AfterInstantiation;
+	import com.yanan.frame.plugin.annotations.Register;
+
+	@Register
+	public class SimpleRegister {
+		private String name;
+		private Date date;
+		public String getName() {
+			return name;
+		}
+		public void setName(String name) {
+			this.name = name;
+		}
+		public Date getDate() {
+			return date;
+		}
+		public void setDate(Date date) {
+			this.date = date;
+		}
+		@AfterInstantiation
+		public void init() {
+			System.out.println(PlugsFactory.getInstance().getPlugin(InvokeHandler.class).getRegisterList());
+			System.out.println("执行init:"+this+"[name=" + name + ", date=" + date + "]");
+		}
+	}
+```
+## 多种资源支持
+* 支持多种资源，可以扩展自定义资源（需要扩展对应的资源解析）
+```java
+	Resource scanRscource = new StandScanResource("classpath:com.test");
+	Resource configResorce = ResourceManager.getResource("classpath:plugin.yc");
+	PlugsFactory.init(scanRscource,configResorce);
+```
+## 全局事件
+```java
+	InterestedEventSource eventSource = new InterestedEventSource() {
+			public String getName(){
+				return "我的事件";
+			}
+		};
+	Environment.getEnviroment().registEventListener(eventSource,
+	event->System.out::print);
+	Environment.getEnviroment().distributeEvent(eventSource, abstractEvent);
+	Environment.getEnviroment().removeEventListener(eventSource, eventListener2);
+```
