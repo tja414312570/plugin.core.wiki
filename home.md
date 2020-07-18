@@ -70,7 +70,7 @@ plugins:[
 			}
 		};
 	Environment.getEnviroment().registEventListener(eventSource,
-	event->System.out::print);
+	event->System.out::println);
 	Environment.getEnviroment().distributeEvent(eventSource, abstractEvent);
 	Environment.getEnviroment().removeEventListener(eventSource, eventListener2);
 ```
