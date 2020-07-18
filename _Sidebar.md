@@ -1,35 +1,39 @@
-# 组件定义
-* 关于Plugin
-* 代理模式
-* hello world
-# 注解定义
-* @Register
-* @Service
-* @Support
-* @AfterInstantiation
-* @Variable
-* 其它注解
-# 配置文件定义
-* plugins
-* class
-* id
-* args
-* method
-* attr
-* init
-* field
-* attribute
-* signlton
-* priority
-* model
-* service
-* ref
-# 拦截器
-* 属性准备 FieldHandler
-* 实例拦截 InstanceHandler
-* 调用拦截 InvokeHandler
-# 参数解析
-# 事件管理
-* 事件注册
-* 事件分发
-* 事件移除
+## [关于Plugin](https://github.com/tja414312570/plugin.core/wiki/home)
+
+## 开始使用
+
+* [1.0 安装](https://github.com/tja414312570/plugin.core/wiki/install)
+* [2.0 HelloWorld](https://github.com/tja414312570/plugin.core/wiki/helloworld)
+
+## API
+# [注解定义](https://github.com/tja414312570/plugin.core/wiki/annotation)
+* [@Register](https://github.com/tja414312570/plugin.core/wiki/)
+* [@Service](https://github.com/tja414312570/plugin.core/wiki/)
+* [@Support](https://github.com/tja414312570/plugin.core/wiki/)
+* [@AfterInstantiation](https://github.com/tja414312570/plugin.core/wiki/)
+* [@Variable](https://github.com/tja414312570/plugin.core/wiki/)
+* [其它注解](https://github.com/tja414312570/plugin.core/wiki/)
+# [配置文件定义](https://github.com/tja414312570/plugin.core/wiki/)
+* [plugins](https://github.com/tja414312570/plugin.core/wiki/)
+* [class](https://github.com/tja414312570/plugin.core/wiki/)
+* [id](https://github.com/tja414312570/plugin.core/wiki/)
+* [args](https://github.com/tja414312570/plugin.core/wiki/)
+* [method](https://github.com/tja414312570/plugin.core/wiki/)
+* [attr](https://github.com/tja414312570/plugin.core/wiki/)
+* [init](https://github.com/tja414312570/plugin.core/wiki/)
+* [field](https://github.com/tja414312570/plugin.core/wiki/)
+* [attribute](https://github.com/tja414312570/plugin.core/wiki/)
+* [signlton](https://github.com/tja414312570/plugin.core/wiki/)
+* [priority](https://github.com/tja414312570/plugin.core/wiki/)
+* [model](https://github.com/tja414312570/plugin.core/wiki/)
+* [service](https://github.com/tja414312570/plugin.core/wiki/)
+* [ref](https://github.com/tja414312570/plugin.core/wiki/)
+# [拦截器](https://github.com/tja414312570/plugin.core/wiki/)
+* [属性准备 FieldHandler](https://github.com/tja414312570/plugin.core/wiki/)
+* [实例拦截 InstanceHandler](https://github.com/tja414312570/plugin.core/wiki/)
+* [调用拦截 InvokeHandler](https://github.com/tja414312570/plugin.core/wiki/)
+# [参数解析](https://github.com/tja414312570/plugin.core/wiki/)
+# [事件管理](https://github.com/tja414312570/plugin.core/wiki/)
+* [事件注册](https://github.com/tja414312570/plugin.core/wiki/)
+* [事件分发](https://github.com/tja414312570/plugin.core/wiki/)
+* [事件移除](https://github.com/tja414312570/plugin.core/wiki/)
