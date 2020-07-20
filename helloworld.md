@@ -1,6 +1,6 @@
-1、安装Plugin.util环境
-2、安装Plugin.core
-3、编写一个简单类
+* 1、安装Plugin.util环境
+* 2、安装Plugin.core
+* 3、编写一个简单类
 ```java
 import java.util.Date;
 
@@ -36,7 +36,7 @@ public class SimpleRegister {
 }
 
 ```
-4、编写Plugin.yc文件
+* 4、编写Plugin.yc文件
 ```java
 #组件列表
 plugins:[
@@ -62,7 +62,7 @@ plugins:[
 		
 	]
 ```
-5、在Main中使用PlugsFactory.init()方法
+* 5、在Main中使用PlugsFactory.init()方法
 ```java
 PlugsFactory.getInstance().init("classpath:plugin.yc");
 ```
