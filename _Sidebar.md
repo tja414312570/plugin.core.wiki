@@ -7,12 +7,12 @@
 
 ## API
 # [注解定义](https://github.com/tja414312570/plugin.core/wiki/annotation)
-* [@Register 实现](https://github.com/tja414312570/plugin.core/wiki/)
-* [@Service 服务](https://github.com/tja414312570/plugin.core/wiki/)
-* [@Support](https://github.com/tja414312570/plugin.core/wiki/)
-* [@AfterInstantiation 实例化后执行方法](https://github.com/tja414312570/plugin.core/wiki/)
-* [@Variable 全局变量获取](https://github.com/tja414312570/plugin.core/wiki/)
-* [其它注解](https://github.com/tja414312570/plugin.core/wiki/)
+* [@Register 实现](https://github.com/tja414312570/plugin.core/wiki/annoregister)
+* [@Service 服务](https://github.com/tja414312570/plugin.core/wiki/annoservice)
+* [@Support](https://github.com/tja414312570/plugin.core/wiki/annosupport)
+* [@AfterInstantiation 实例化后执行方法](https://github.com/tja414312570/plugin.core/wiki/annoafterins)
+* [@Variable 全局变量获取](https://github.com/tja414312570/plugin.core/wiki/annovariable)
+* [其它注解](https://github.com/tja414312570/plugin.core/wiki/annoother)
 # [配置文件定义](https://github.com/tja414312570/plugin.core/wiki/)
 * [plugins](https://github.com/tja414312570/plugin.core/wiki/)
 * [class](https://github.com/tja414312570/plugin.core/wiki/)
