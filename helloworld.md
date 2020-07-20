@@ -64,5 +64,5 @@ plugins:[
 ```
 * 5、在Main中使用PlugsFactory.init()方法
 ```java
-PlugsFactory.getInstance().init("classpath:plugin.yc");
+PlugsFactory.init("classpath:plugin.yc");
 ```
