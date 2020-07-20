@@ -6,7 +6,7 @@
 * [2.0 HelloWorld](https://github.com/tja414312570/plugin.core/wiki/helloworld)
 
 ## 定义
-* [服务与注册器](https://github.com/tj(https://github.com/tja414312570/plugin.core/wiki/definiton)
+* [服务与注册器](https://github.com/tja414312570/plugin.core/wiki/definiton)
 * [PlugsFactory](https://github.com/tja414312570/plugin.core/wiki/plugsfactory)
 * [资源解析器 ResourceDecoder](https://github.com/tja414312570/plugin.core/wiki/resourcedecoder)
 * [组件定义RegisterDefinition](https://github.com/tja414312570/plugin.core/wiki/registerdefinition)
