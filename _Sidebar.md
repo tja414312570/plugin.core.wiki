@@ -7,11 +7,11 @@
 
 ## API
 # [注解定义](https://github.com/tja414312570/plugin.core/wiki/annotation)
-* [@Register](https://github.com/tja414312570/plugin.core/wiki/)
-* [@Service](https://github.com/tja414312570/plugin.core/wiki/)
+* [@Register 实现](https://github.com/tja414312570/plugin.core/wiki/)
+* [@Service 服务](https://github.com/tja414312570/plugin.core/wiki/)
 * [@Support](https://github.com/tja414312570/plugin.core/wiki/)
-* [@AfterInstantiation](https://github.com/tja414312570/plugin.core/wiki/)
-* [@Variable](https://github.com/tja414312570/plugin.core/wiki/)
+* [@AfterInstantiation 实例化后执行方法](https://github.com/tja414312570/plugin.core/wiki/)
+* [@Variable 全局变量获取](https://github.com/tja414312570/plugin.core/wiki/)
 * [其它注解](https://github.com/tja414312570/plugin.core/wiki/)
 # [配置文件定义](https://github.com/tja414312570/plugin.core/wiki/)
 * [plugins](https://github.com/tja414312570/plugin.core/wiki/)
