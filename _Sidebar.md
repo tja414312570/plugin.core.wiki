@@ -5,6 +5,14 @@
 * [1.0 安装](https://github.com/tja414312570/plugin.core/wiki/install)
 * [2.0 HelloWorld](https://github.com/tja414312570/plugin.core/wiki/helloworld)
 
+## 定义
+* [服务与注册器](https://github.com/tj(https://github.com/tja414312570/plugin.core/wiki/definiton)
+* [PlugsFactory](https://github.com/tja414312570/plugin.core/wiki/plugsfactory)
+* [资源解析器 ResourceDecoder](https://github.com/tja414312570/plugin.core/wiki/resourcedecoder)
+* [组件定义RegisterDefinition](https://github.com/tja414312570/plugin.core/wiki/registerdefinition)
+* [方法定义与构造器定义MethodDefinition](https://github.com/tja414312570/plugin.core/wiki/methodDefinition)
+* [拦截器](https://github.com/tja414312570/plugin.core/wiki/handle)
+
 ## API
 # [注解定义](https://github.com/tja414312570/plugin.core/wiki/annotation)
 * [@Register 实现](https://github.com/tja414312570/plugin.core/wiki/annoregister)
