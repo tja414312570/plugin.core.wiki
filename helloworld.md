@@ -12,7 +12,6 @@ public class SimpleRegister {
 		return new SimpleRegister();
 	}
 	public void init() {
-		System.out.println(PlugsFactory.getInstance().getPlugin(InvokeHandler.class).getRegisterList());
 		System.out.println("执行init:"+this+"[name=" + name + ", date=" + date + "]");
 	}
 	public void init2() {
