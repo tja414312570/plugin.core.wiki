@@ -9,6 +9,7 @@
 * [服务与注册器](https://github.com/tja414312570/plugin.core/wiki/definiton)
 * [PlugsFactory](https://github.com/tja414312570/plugin.core/wiki/plugsfactory)
 * [资源解析器 ResourceDecoder](https://github.com/tja414312570/plugin.core/wiki/resourcedecoder)
+* [组件定义构建工厂 PluginDefinitionBuilderFactory](https://github.com/tja414312570/plugin.core/wiki/definitionbuilder)
 * [组件定义RegisterDefinition](https://github.com/tja414312570/plugin.core/wiki/registerdefinition)
 * [方法定义与构造器定义MethodDefinition](https://github.com/tja414312570/plugin.core/wiki/methodDefinition)
 * [参数解析器](https://github.com/tja414312570/plugin.core/wiki/parameterresolver)
