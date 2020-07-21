@@ -24,8 +24,6 @@ public class SimpleRegister {
 ```java
 #组件列表
 plugins:[
-		com.yanan.frame.plugin.builder.resolver.ArrayParameterResolver,#数组解析
-		com.yanan.frame.plugin.builder.resolver.ReferenceParameterResolver,#引用解析
 		com.yanan.frame.plugin.builder.resolver.DateParameterResolver,#日期解析
 		{
 			class:com.test.SimpleRegister,  
