@@ -1,4 +1,4 @@
-## PlugsFactory 提供统一定义获取与实例获取，本质是一个定义容器（DefinitionContainer）
+## PlugsFactory 提供统一定义获取与实例获取，本质是一个定义容器（DefinitionContainer），同时处理Plugin和Register的关系
 # 获取实例
 * PlugsFactory采用单例模式，让整个架构仅有一个容器
 * 通过getInstance()方法就可以获取到实例
