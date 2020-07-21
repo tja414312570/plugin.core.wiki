@@ -11,7 +11,7 @@
 * [资源解析器 ResourceDecoder](https://github.com/tja414312570/plugin.core/wiki/resourcedecoder)
 * [组件定义RegisterDefinition](https://github.com/tja414312570/plugin.core/wiki/registerdefinition)
 * [方法定义与构造器定义MethodDefinition](https://github.com/tja414312570/plugin.core/wiki/methodDefinition)
-* [拦截器](https://github.com/tja414312570/plugin.core/wiki/handle)
+* [参数解析器](https://github.com/tja414312570/plugin.core/wiki/parameterresolver)
 
 ## API
 # [注解定义](https://github.com/tja414312570/plugin.core/wiki/annotation)
